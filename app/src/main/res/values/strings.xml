@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">گاوصندوق 8086</string>
+    <string name="nav_simulator">شبیه‌ساز</string>
+    <string name="nav_hardware">سخت‌افزار</string>
+    <string name="nav_assembly">کد اسمبلی</string>
+    <string name="nav_tests">آزمون‌ها</string>
+    <string name="nav_docs">مستندات</string>
+    <string name="cd_hardware_hero">تصویر مدار آزمایشگاهی گاوصندوق هوشمند مبتنی بر Intel 8086 و 8255</string>
+    <string name="cd_mute_audio">قطع یا وصل صدای بازر</string>
+    <string name="cd_lcd_display">نمایشگر LCD شانزده در دو شبیه‌سازی‌شده</string>
+    <string name="cd_copy_code">کپی کد اسمبلی</string>
+    <string name="cd_share_file">اشتراک‌گذاری فایل</string>
+    <string name="cd_reset_sim">ریست سخت‌افزاری سیستم</string>
+</resources>

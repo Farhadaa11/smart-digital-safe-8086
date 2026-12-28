@@ -1,0 +1,6 @@
+{
+  "name": "گاوصندوق 8086",
+  "description": "شبیه‌ساز تعاملی، کد اسمبلی، طراحی سخت‌افزار و مستندات دانشگاهی پروژه گاوصندوق هوشمند دیجیتال مبتنی بر ریزپردازنده Intel 8086",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
